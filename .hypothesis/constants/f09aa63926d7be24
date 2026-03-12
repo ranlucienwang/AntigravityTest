@@ -1,0 +1,4 @@
+# file: /Users/user/Desktop/code/AntigravityTest/logistic_regression.py
+# hypothesis_version: 6.151.9
+
+[1e-07, 0.05, 0.3, 0.5, 1.0, 100, 200, 1000, 'Decision Boundary', 'Feature 1', 'Feature 2', 'Training...', 'W', '__main__', 'b', 'epochs', 'k', 'learning_rate']
